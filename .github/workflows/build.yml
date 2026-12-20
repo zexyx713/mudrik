@@ -21,6 +21,9 @@ jobs:
           flutter-version: '3.24.0'
           channel: 'stable'
 
+      - name: Create Android project scaffold
+        run: flutter create --platforms=android --org com.example --project-name mudrik .
+
       - run: flutter pub get
       - run: flutter build apk --release
 
